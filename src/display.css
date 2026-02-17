@@ -1,0 +1,41 @@
+.ln-row {
+  display: flex;flex-wrap: wrap;
+  gap: 16px;}
+
+.ln-col {
+  flex: 1;min-width: 0;}
+
+/* col-1 até col-12 (12 colunas) */
+.ln-col-1  { flex: 0 0 calc(8.333%  - 16px); }
+.ln-col-2  { flex: 0 0 calc(16.666% - 16px); }
+.ln-col-3  { flex: 0 0 calc(25%     - 16px); }
+.ln-col-4  { flex: 0 0 calc(33.333% - 16px); }
+.ln-col-5  { flex: 0 0 calc(41.666% - 16px); }
+.ln-col-6  { flex: 0 0 calc(50%     - 16px); }
+.ln-col-7  { flex: 0 0 calc(58.333% - 16px); }
+.ln-col-8  { flex: 0 0 calc(66.666% - 16px); }
+.ln-col-9  { flex: 0 0 calc(75%     - 16px); }
+.ln-col-10 { flex: 0 0 calc(83.333% - 16px); }
+.ln-col-11 { flex: 0 0 calc(91.666% - 16px); }
+.ln-col-12 { flex: 0 0 100%; }
+
+.ln-col-1, .ln-col-2, .ln-col-3, .ln-col-4, .ln-col-5, .ln-col-6,
+.ln-col-7, .ln-col-8, .ln-col-9, .ln-col-10, .ln-col-11, .ln-col-12 {
+  flex-shrink: 0;
+}
+/* width */
+.w-1  { width: clamp(80px,  8.333%,  160px); }
+.w-2  { width: clamp(120px, 16.666%, 240px); }
+.w-3  { width: clamp(160px, 25%,     320px); }
+.w-4  { width: clamp(200px, 33.333%, 400px); }
+.w-5  { width: clamp(240px, 41.666%, 480px); }
+.w-6  { width: clamp(280px, 50%,     560px); }
+.w-7  { width: clamp(320px, 58.333%, 640px); }
+.w-8  { width: clamp(360px, 66.666%, 720px); }
+.w-9  { width: clamp(400px, 75%,     800px); }
+.w-10 { width: clamp(440px, 83.333%, 880px); }
+.w-11 { width: clamp(480px, 91.666%, 960px); }
+.w-12 { width: 100%; }
+
+
+.ln-flex{display: flex!important;}
