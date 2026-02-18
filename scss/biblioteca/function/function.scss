@@ -1,0 +1,12 @@
+@function contraste-color($background){
+    @if(lightness($background) > 50){
+        @return #000;
+    }@else{
+        @return #fff;
+    }
+}
+
+@mixin btn-color($color){
+    background-color: $color!important;
+    color:contraste-color($color)
+}

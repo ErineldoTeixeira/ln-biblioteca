@@ -1,0 +1,13 @@
+// padrao font-size 1.2
+[class*=ln-btn]{
+    border:none;display: inline-flex;
+    text-align: center;overflow: hidden;
+    cursor: pointer;
+    &:active{scale:.97};
+}
+.ln-btn-s{padding: 5px 14px;font-size: $font-size-1;}
+.ln-btn{padding:8px 16px}
+.ln-btn-l{padding: 10px 18px;font-size: $font-size-4;}
+.ln-btn-xl{padding: 12px 20px;font-size: $font-size-5;}
+
+

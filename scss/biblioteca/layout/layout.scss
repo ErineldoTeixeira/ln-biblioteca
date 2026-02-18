@@ -1,0 +1,36 @@
+
+$break-md: 768px;
+$break-lg: 1024px;
+
+.ln-container{
+    margin:0 10px;}
+
+.ln-row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.ln-col {
+  flex: 1 1 0;
+}
+
+@for $i from 1 through 12 {
+  .ln-col-#{$i} {
+    width: calc(#{$i} / 12 * 100%);
+    background-color: #ddd;
+  }
+
+  @media (max-width: $break-md) {
+    .ln-col-md-#{$i} {
+      width: 100%;
+      background-color: #ddd;
+    }
+  }
+
+  @media (min-width: $break-lg) {
+    .ln-col-lg-#{$i} {
+      width: calc(#{$i} / 12 * 100%);
+    }
+  }
+}
+

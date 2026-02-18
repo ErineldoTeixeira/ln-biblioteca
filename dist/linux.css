@@ -1,0 +1,481 @@
+html {
+  line-height: 1;
+  /* 1 */
+  -webkit-text-size-adjust: 100%;
+  /* 2 */ }
+
+body {
+  margin: 0; }
+
+main {
+  display: block; }
+
+h1 {
+  font-size: 2em; }
+
+hr {
+  box-sizing: content-box;
+  /* 1 */
+  height: 0;
+  /* 1 */
+  overflow: visible;
+  /* 2 */ }
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+pre {
+  font-family: monospace, monospace;
+  /* 1 */
+  font-size: 1em;
+  /* 2 */ }
+
+a {
+  background-color: transparent;
+  text-decoration: none; }
+
+abbr[title] {
+  border-bottom: none;
+  /* 1 */
+  text-decoration: underline;
+  /* 2 */
+  text-decoration: underline dotted;
+  /* 2 */ }
+
+ul {
+  list-style: none; }
+
+b,
+strong {
+  font-weight: bolder; }
+
+code,
+kbd,
+samp {
+  font-family: monospace, monospace;
+  /* 1 */
+  font-size: 1em;
+  /* 2 */ }
+
+small {
+  font-size: 80%; }
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline; }
+
+sub {
+  bottom: -0.25em; }
+
+sup {
+  top: -0.5em; }
+
+img {
+  border-style: none;
+  display: block;
+  width: 100%; }
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit;
+  /* 1 */
+  font-size: 100%;
+  /* 1 */
+  line-height: 1.15;
+  /* 1 */
+  margin: 0;
+  /* 2 */
+  outline: none; }
+
+button,
+input {
+  /* 1 */
+  overflow: visible; }
+
+button,
+select {
+  /* 1 */
+  text-transform: none; }
+
+button,
+[type="button"],
+[type="reset"],
+[type="submit"] {
+  -webkit-appearance: button; }
+
+/**
+ * Remove the inner border and padding in Firefox.
+ */
+button::-moz-focus-inner,
+[type="button"]::-moz-focus-inner,
+[type="reset"]::-moz-focus-inner,
+[type="submit"]::-moz-focus-inner {
+  border-style: none;
+  padding: 0; }
+
+/**
+ * Restore the focus styles unset by the previous rule.
+ */
+button:-moz-focusring,
+[type="button"]:-moz-focusring,
+[type="reset"]:-moz-focusring,
+[type="submit"]:-moz-focusring {
+  outline: 1px dotted ButtonText; }
+
+/**
+ * Correct the padding in Firefox.
+ */
+fieldset {
+  padding: 0.35em 0.75em 0.625em; }
+
+/**
+ * 1. Correct the text wrapping in Edge and IE.
+ * 2. Correct the color inheritance from `fieldset` elements in IE.
+ * 3. Remove the padding so developers are not caught out when they zero out
+ *    `fieldset` elements in all browsers.
+ */
+legend {
+  box-sizing: border-box;
+  /* 1 */
+  color: inherit;
+  /* 2 */
+  display: table;
+  /* 1 */
+  max-width: 100%;
+  /* 1 */
+  padding: 0;
+  /* 3 */
+  white-space: normal;
+  /* 1 */ }
+
+/**
+ * Add the correct vertical alignment in Chrome, Firefox, and Opera.
+ */
+progress {
+  vertical-align: baseline; }
+
+/**
+ * Remove the default vertical scrollbar in IE 10+.
+ */
+textarea {
+  overflow: auto; }
+
+/**
+ * 1. Add the correct box sizing in IE 10.
+ * 2. Remove the padding in IE 10.
+ */
+[type="checkbox"],
+[type="radio"] {
+  box-sizing: border-box;
+  /* 1 */
+  padding: 0;
+  /* 2 */ }
+
+[type='text'] {
+  padding: 8px 15px; }
+
+/**
+ * Correct the cursor style of increment and decrement buttons in Chrome.
+ */
+[type="number"]::-webkit-inner-spin-button,
+[type="number"]::-webkit-outer-spin-button {
+  height: auto; }
+
+/**
+ * 1. Correct the odd appearance in Chrome and Safari.
+ * 2. Correct the outline style in Safari.
+ */
+[type="search"] {
+  -webkit-appearance: textfield;
+  /* 1 */
+  outline-offset: -2px;
+  /* 2 */ }
+
+/**
+ * Remove the inner padding in Chrome and Safari on macOS.
+ */
+[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none; }
+
+/**
+ * 1. Correct the inability to style clickable types in iOS and Safari.
+ * 2. Change font properties to `inherit` in Safari.
+ */
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  /* 1 */
+  font: inherit;
+  /* 2 */ }
+
+/* Interactive
+   ========================================================================== */
+/*
+ * Add the correct display in Edge, IE 10+, and Firefox.
+ */
+details {
+  display: block; }
+
+/*
+ * Add the correct display in all browsers.
+ */
+summary {
+  display: list-item; }
+
+/* Misc
+   ========================================================================== */
+/**
+ * Add the correct display in IE 10+.
+ */
+template {
+  display: none; }
+
+/**
+ * Add the correct display in IE 10.
+ */
+[hidden] {
+  display: none; }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif; }
+
+/* meu reset */
+h1 {
+  font-size: 2rem;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  margin-block-start: 0em;
+  margin-block-end: 0em; }
+
+h2 {
+  font-size: 1.8rem;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  margin-block-start: 0em;
+  margin-block-end: 0em; }
+
+h3 {
+  font-size: 1.6rem;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  margin-block-start: 0em;
+  margin-block-end: 0em; }
+
+h4 {
+  font-size: 1.4rem;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  margin-block-start: 0em;
+  margin-block-end: 0em; }
+
+h5 {
+  font-size: 1.2rem;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  margin-block-start: 0em;
+  margin-block-end: 0em; }
+
+h6, span {
+  font-size: 1rem;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  margin-block-start: 0em;
+  margin-block-end: 0em; }
+
+a, button, p, input {
+  font-size: 1.2rem; }
+
+.ln-container {
+  margin: 0 10px; }
+
+.ln-row {
+  display: flex;
+  flex-wrap: wrap; }
+
+.ln-col {
+  flex: 1 1 0; }
+
+.ln-col-1 {
+  width: calc(1 / 12 * 100%);
+  background-color: #ddd; }
+
+@media (max-width: 768px) {
+  .ln-col-md-1 {
+    width: 100%;
+    background-color: #ddd; } }
+@media (min-width: 1024px) {
+  .ln-col-lg-1 {
+    width: calc(1 / 12 * 100%); } }
+.ln-col-2 {
+  width: calc(2 / 12 * 100%);
+  background-color: #ddd; }
+
+@media (max-width: 768px) {
+  .ln-col-md-2 {
+    width: 100%;
+    background-color: #ddd; } }
+@media (min-width: 1024px) {
+  .ln-col-lg-2 {
+    width: calc(2 / 12 * 100%); } }
+.ln-col-3 {
+  width: calc(3 / 12 * 100%);
+  background-color: #ddd; }
+
+@media (max-width: 768px) {
+  .ln-col-md-3 {
+    width: 100%;
+    background-color: #ddd; } }
+@media (min-width: 1024px) {
+  .ln-col-lg-3 {
+    width: calc(3 / 12 * 100%); } }
+.ln-col-4 {
+  width: calc(4 / 12 * 100%);
+  background-color: #ddd; }
+
+@media (max-width: 768px) {
+  .ln-col-md-4 {
+    width: 100%;
+    background-color: #ddd; } }
+@media (min-width: 1024px) {
+  .ln-col-lg-4 {
+    width: calc(4 / 12 * 100%); } }
+.ln-col-5 {
+  width: calc(5 / 12 * 100%);
+  background-color: #ddd; }
+
+@media (max-width: 768px) {
+  .ln-col-md-5 {
+    width: 100%;
+    background-color: #ddd; } }
+@media (min-width: 1024px) {
+  .ln-col-lg-5 {
+    width: calc(5 / 12 * 100%); } }
+.ln-col-6 {
+  width: calc(6 / 12 * 100%);
+  background-color: #ddd; }
+
+@media (max-width: 768px) {
+  .ln-col-md-6 {
+    width: 100%;
+    background-color: #ddd; } }
+@media (min-width: 1024px) {
+  .ln-col-lg-6 {
+    width: calc(6 / 12 * 100%); } }
+.ln-col-7 {
+  width: calc(7 / 12 * 100%);
+  background-color: #ddd; }
+
+@media (max-width: 768px) {
+  .ln-col-md-7 {
+    width: 100%;
+    background-color: #ddd; } }
+@media (min-width: 1024px) {
+  .ln-col-lg-7 {
+    width: calc(7 / 12 * 100%); } }
+.ln-col-8 {
+  width: calc(8 / 12 * 100%);
+  background-color: #ddd; }
+
+@media (max-width: 768px) {
+  .ln-col-md-8 {
+    width: 100%;
+    background-color: #ddd; } }
+@media (min-width: 1024px) {
+  .ln-col-lg-8 {
+    width: calc(8 / 12 * 100%); } }
+.ln-col-9 {
+  width: calc(9 / 12 * 100%);
+  background-color: #ddd; }
+
+@media (max-width: 768px) {
+  .ln-col-md-9 {
+    width: 100%;
+    background-color: #ddd; } }
+@media (min-width: 1024px) {
+  .ln-col-lg-9 {
+    width: calc(9 / 12 * 100%); } }
+.ln-col-10 {
+  width: calc(10 / 12 * 100%);
+  background-color: #ddd; }
+
+@media (max-width: 768px) {
+  .ln-col-md-10 {
+    width: 100%;
+    background-color: #ddd; } }
+@media (min-width: 1024px) {
+  .ln-col-lg-10 {
+    width: calc(10 / 12 * 100%); } }
+.ln-col-11 {
+  width: calc(11 / 12 * 100%);
+  background-color: #ddd; }
+
+@media (max-width: 768px) {
+  .ln-col-md-11 {
+    width: 100%;
+    background-color: #ddd; } }
+@media (min-width: 1024px) {
+  .ln-col-lg-11 {
+    width: calc(11 / 12 * 100%); } }
+.ln-col-12 {
+  width: calc(12 / 12 * 100%);
+  background-color: #ddd; }
+
+@media (max-width: 768px) {
+  .ln-col-md-12 {
+    width: 100%;
+    background-color: #ddd; } }
+@media (min-width: 1024px) {
+  .ln-col-lg-12 {
+    width: calc(12 / 12 * 100%); } }
+[class*=ln-btn] {
+  border: none;
+  display: inline-flex;
+  text-align: center;
+  overflow: hidden;
+  cursor: pointer; }
+  [class*=ln-btn]:active {
+    scale: .97; }
+
+.ln-btn-s {
+  padding: 5px 14px;
+  font-size: 1rem; }
+
+.ln-btn {
+  padding: 8px 16px; }
+
+.ln-btn-l {
+  padding: 10px 18px;
+  font-size: 1.6rem; }
+
+.ln-btn-xl {
+  padding: 12px 20px;
+  font-size: 1.8rem; }
+
+.ln-primary {
+  background-color: #0051ff !important;
+  color: #fff; }
+
+.ln-secondary {
+  background-color: #555252 !important;
+  color: #fff; }
+
+.ln-info {
+  background-color: #0bb6cc !important;
+  color: #fff; }
+
+/*# sourceMappingURL=linux.css.map */
